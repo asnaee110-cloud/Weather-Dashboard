@@ -27,5 +27,3 @@ Weather data is provided by OpenWeatherMap.
 2. Open the project folder.
 3. Open `index.html` in your browser.
 
-## Author
-Asna
