@@ -27,7 +27,7 @@ Weather Dashboard is a web application that allows users to search for different
 - CSS3
 - JavaScript
 - OpenWeatherMap API
-- Local Storage (for favourite cities, if enabled in your current version)
+- Local Storage (for favourite cities)
 
 ## 🌐 API
 
@@ -36,7 +36,7 @@ Weather information is fetched from the OpenWeatherMap API.
 ## 🚀 How to Run
 
 1. Clone this repository:
-   `git clone YOUR_GITHUB_REPOSITORY_URL`
+   `git clone https://github.com/asnaee110-cloud/Weather-Dashboard.git`
 2. Open the project folder.
 3. Open `index.html` in your browser.
 
