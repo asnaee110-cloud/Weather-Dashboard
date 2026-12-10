@@ -4,7 +4,7 @@ A responsive Weather Dashboard built using HTML, CSS, and JavaScript.
 
 ## 📸 Project Preview
 
-![Weather Dashboard Screenshot](screenshots/weather-dashboard.png)
+![Weather Dashboard](weather-dashboard.png)
 
 ## 📌 About the Project
 
